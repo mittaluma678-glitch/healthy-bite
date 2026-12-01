@@ -5,9 +5,9 @@ const AuthContext = createContext();
 const DEFAULT_USER = {
   id: "usr_101",
   name: "Ananya S.",
-  email: "ananya.s@pes.edu",
-  phone: "+91 98450 12345",
-  campus: "Christ University / PES University, Bengaluru",
+  email: "demo@example.com",
+  phone: "+91 XXXXX XXXXX",
+  campus: "Panipat, Haryana",
   dietPreference: "High-Protein Vegetarian",
   loyaltyPoints: 420,
   streakDays: 14,

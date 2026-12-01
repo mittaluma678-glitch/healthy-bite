@@ -3,7 +3,7 @@ import { useAuth } from '../context/AuthContext';
 
 export default function LoginPage({ navigate }) {
   const { login } = useAuth();
-  const [emailOrPhone, setEmailOrPhone] = useState('ananya.s@pes.edu');
+  const [emailOrPhone, setEmailOrPhone] = useState('demo@example.com');
   const [password, setPassword] = useState('healthy123');
 
   const handleLogin = (e) => {

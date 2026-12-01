@@ -34,7 +34,7 @@ export default function SellerHubPage({ navigate }) {
               <div className="flex items-center gap-1.5 mb-1">
                 <span className={`inline-block w-2 h-2 rounded-full ${isKitchenOnline ? 'bg-primary-container animate-pulse' : 'bg-outline'}`}></span>
                 <span className="font-label-sm text-xs text-primary-container uppercase tracking-wider font-bold">
-                  Verified Cloud Kitchen
+                  Sample Kitchen (Demo)
                 </span>
               </div>
               <h1 className="font-title-md md:font-headline-md text-lg md:text-xl text-on-surface font-extrabold truncate">
@@ -42,20 +42,11 @@ export default function SellerHubPage({ navigate }) {
               </h1>
               <span className="font-body-sm text-xs text-on-surface-variant flex items-center gap-1 mt-0.5">
                 <span className="material-symbols-outlined text-[15px] text-primary-container">store</span>
-                Koramangala 4th Block, Bengaluru
+                Panipat, Haryana
               </span>
             </div>
 
-            {/* FSSAI Audit Badge */}
-            <div className="bg-primary-fixed/30 px-3 py-1.5 rounded-xl flex items-center gap-1.5 border border-primary-fixed">
-              <span className="material-symbols-outlined text-[18px] text-primary" style={{ fontVariationSettings: "'FILL' 1" }}>
-                verified
-              </span>
-              <div className="flex flex-col text-right">
-                <span className="text-[9px] text-primary font-bold uppercase tracking-wider leading-none">FSSAI AUDIT</span>
-                <span className="text-sm font-extrabold text-primary leading-tight">98<span className="text-[10px] text-primary/70">/100</span></span>
-              </div>
-            </div>
+            
           </div>
 
           {/* Live Kitchen Toggle Bar */}
@@ -153,7 +144,7 @@ export default function SellerHubPage({ navigate }) {
             <div>
               <div className="font-currency-md text-lg font-extrabold text-on-surface">4.9 / 5.0</div>
               <div className="font-body-sm text-[11px] text-outline mt-0.5">
-                Based on 488 campus ratings
+                Sample value
               </div>
             </div>
           </div>

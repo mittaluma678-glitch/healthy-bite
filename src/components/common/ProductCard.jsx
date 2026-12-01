@@ -50,7 +50,7 @@ export default function ProductCard({ product, onSelectProduct }) {
             star
           </span>
           <span className="font-label-sm text-xs text-on-surface font-bold">{product.rating}</span>
-          {product.reviewsCount && (
+          {false && (
             <span className="font-label-sm text-[10px] text-outline">({product.reviewsCount})</span>
           )}
         </div>

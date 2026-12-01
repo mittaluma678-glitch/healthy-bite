@@ -135,7 +135,7 @@ export default function HomePage({ navigate, onSelectProduct }) {
             </h1>
 
             <p className="font-body-sm md:font-body-md text-sm md:text-base text-on-surface-variant mt-2.5 mb-5 leading-relaxed">
-              Ditch hostel oily snacks & processed fast food. Fresh, calorie-conscious meals delivered in 25 mins to your campus gate or office desk.
+              Ditch hostel oily snacks & processed fast food. Fresh, calorie-conscious meals proposed for students and office workers in Panipat.
             </p>
 
             <div className="flex flex-wrap items-center gap-3">
@@ -162,7 +162,7 @@ export default function HomePage({ navigate, onSelectProduct }) {
             </div>
             <div className="flex flex-col">
               <span className="font-label-sm text-xs text-on-surface-variant font-semibold">Speedy Campus Run</span>
-              <span className="font-label-md text-sm text-on-surface font-extrabold mt-0.5">25 Mins Guaranteed</span>
+              <span className="font-label-md text-sm text-on-surface font-extrabold mt-0.5">25 Min Target</span>
             </div>
           </div>
         </div>
@@ -249,7 +249,7 @@ export default function HomePage({ navigate, onSelectProduct }) {
               {selectedCategory === 'All' ? 'Featured Healthy Meals' : selectedCategory}
             </h2>
             <p className="font-body-sm text-xs text-on-surface-variant">
-              Macro-balanced, prepared fresh daily by certified cloud chefs
+              Macro-balanced, with calorie and protein information
             </p>
           </div>
           <button 
@@ -287,41 +287,6 @@ export default function HomePage({ navigate, onSelectProduct }) {
         )}
       </section>
 
-      {/* Real Student Reviews Snippet */}
-      <section className="px-margin mt-8">
-        <div className="relative overflow-hidden bg-surface-container-lowest rounded-2xl p-5 shadow-sm border border-surface-container">
-          <div className="flex items-start sm:items-center gap-4">
-            <div className="relative shrink-0">
-              <img 
-                alt="Ananya S." 
-                className="w-14 h-14 rounded-full object-cover border-2 border-primary-container/20" 
-                src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNiQBHkI8L5pz1WwBOkxe5RCqsKylGVnO6uUJmF2hhKeQyZqNeLWKCCoul-mg--b51NNkR_3h-LhBxvn8MvaZ2Td6I2PdFMP45fn3akuwMycHhi4rj1NtEqvBies7QSeBYIrIFO6pxw6BGvfGe0zBwojEHmIFj7sZ86ykx-WjtY2JVQrjCUQoubSIGWvIfClrYURD0QQovrV8oYft-MNaWUH-iZTbkpc1AJG1Fo48L"
-              />
-              <div className="absolute -bottom-1 -right-1 w-5 h-5 rounded-full bg-primary-container text-on-primary flex items-center justify-center shadow-sm">
-                <span className="material-symbols-outlined text-[12px]">format_quote</span>
-              </div>
-            </div>
-            <div className="flex-1 min-w-0">
-              <div className="flex items-center gap-1 text-tertiary mb-1">
-                {[...Array(5)].map((_, i) => (
-                  <span key={i} className="material-symbols-outlined text-[15px]" style={{ fontVariationSettings: "'FILL' 1" }}>
-                    star
-                  </span>
-                ))}
-                <span className="text-xs font-bold text-on-surface ml-1">5.0</span>
-              </div>
-              <p className="font-body-sm text-xs md:text-sm text-on-surface italic line-clamp-2 md:line-clamp-none leading-relaxed">
-                “Saves me from hostel oily food during exam weeks! The high-protein chilla actually keeps me energetic throughout 4-hour lab sessions without sugar crashes.”
-              </p>
-              <div className="flex items-center gap-2 mt-1.5">
-                <span className="font-label-sm text-xs text-on-surface font-bold">Ananya S.</span>
-                <span className="font-label-sm text-xs text-outline">· PES University, 3rd Year B.Tech</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
       {/* Campus Subscriptions Banner */}
       <section className="px-margin mt-5">
         <div className="bg-gradient-to-r from-primary-container via-primary to-[#004e20] text-on-primary rounded-3xl p-5 md:p-7 flex flex-col md:flex-row items-start md:items-center justify-between gap-4 shadow-lg">
@@ -355,7 +320,7 @@ export default function HomePage({ navigate, onSelectProduct }) {
             </div>
             <div className="flex flex-col">
               <span className="font-label-md text-sm text-on-surface font-bold">Need diet guidance or custom macros?</span>
-              <span className="font-body-sm text-xs text-outline">WhatsApp nutritionist support · Available 8 AM - 11 PM</span>
+              <span className="font-body-sm text-xs text-outline">Send us your enquiry by email</span>
             </div>
           </div>
           <button 
@@ -364,7 +329,7 @@ export default function HomePage({ navigate, onSelectProduct }) {
             type="button"
           >
             <span className="material-symbols-outlined text-[16px]">chat</span>
-            <span>Chat with Nutritionist</span>
+            <span>Contact Us</span>
           </button>
         </div>
       </section>

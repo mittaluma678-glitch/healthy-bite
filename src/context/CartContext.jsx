@@ -53,9 +53,9 @@ export function CartProvider({ children }) {
   const [promoApplied, setPromoApplied] = useState(true);
   const [deliveryAddress, setDeliveryAddress] = useState({
     title: "Campus Hub",
-    line1: "Room 304, Kaveri Hostel",
-    line2: "Christ University Main Campus, Bengaluru",
-    alt: "Desk 4B, WeWork Koramangala"
+    line1: "Room 304, Girls Hostel",
+    line2: "Geeta University area, Panipat",
+    alt: "Office Desk 4B, Model Town"
   });
   const [deliveryNote, setDeliveryNote] = useState("Leave at hostel gate, Call on arrival");
 

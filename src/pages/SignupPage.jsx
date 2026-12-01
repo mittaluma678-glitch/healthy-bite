@@ -7,7 +7,7 @@ export default function SignupPage({ navigate }) {
     name: '',
     email: '',
     phone: '',
-    campus: 'Christ University Main Campus',
+    campus: 'College Campus, Panipat',
     dietPreference: 'High-Protein Vegetarian'
   });
 
@@ -49,7 +49,7 @@ export default function SignupPage({ navigate }) {
             <input 
               required
               className="w-full px-3 py-2 bg-surface-container-low text-xs rounded-xl border border-surface-container focus:outline-none focus:ring-1 focus:ring-primary-container text-on-surface"
-              placeholder="e.g. PES University, Christ, Jain"
+              placeholder="e.g. Your college name"
               value={formData.campus}
               onChange={e => setFormData({ ...formData, campus: e.target.value })}
             />
@@ -62,7 +62,7 @@ export default function SignupPage({ navigate }) {
                 required
                 type="tel"
                 className="w-full px-3 py-2 bg-surface-container-low text-xs rounded-xl border border-surface-container focus:outline-none focus:ring-1 focus:ring-primary-container text-on-surface"
-                placeholder="+91 98450 12345"
+                placeholder="+91 XXXXX XXXXX"
                 value={formData.phone}
                 onChange={e => setFormData({ ...formData, phone: e.target.value })}
               />

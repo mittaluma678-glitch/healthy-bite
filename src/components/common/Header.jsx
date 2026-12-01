@@ -8,8 +8,8 @@ export default function Header({ currentPath, navigate }) {
   const [showLocationModal, setShowLocationModal] = useState(false);
 
   const LOCATIONS = [
-    { title: "Campus Hub", line1: "Room 304, Kaveri Hostel", line2: "Christ University Main Campus, Bengaluru" },
-    { title: "Co-Working Office", line1: "Desk 4B, WeWork Koramangala", line2: "4th Block, 80 Feet Rd, Bengaluru" },
+    { title: "Campus Hub", line1: "Room 304, Girls Hostel", line2: "Geeta University area, Panipat" },
+    { title: "Co-Working Office", line1: "Office Desk 4B, Model Town", line2: "Model Town, Panipat" },
     { title: "Student PG", line1: "Flat 202, Green Living Residency", line2: "Tavarekere Main Rd, BTM 1st Stage" }
   ];
 
@@ -82,7 +82,7 @@ export default function Header({ currentPath, navigate }) {
                 Deliver to <span className="material-symbols-outlined text-[14px] leading-none text-primary-container font-bold">location_on</span>
               </span>
               <span className="flex items-center gap-0.5 text-on-surface font-title-sm text-sm truncate font-semibold group-hover:text-primary transition-colors">
-                {deliveryAddress?.line1 || "Koramangala 4th Block, Bengaluru"}
+                {deliveryAddress?.line1 || "Panipat, Haryana"}
                 <span className="material-symbols-outlined text-[18px] text-on-surface-variant shrink-0">expand_more</span>
               </span>
             </button>

@@ -134,7 +134,7 @@ export default function ProductDetailPage({ product, navigate, onBack }) {
               <span className="material-symbols-outlined text-[14px]" style={{ fontVariationSettings: "'FILL' 1" }}>
                 verified
               </span>
-              <span>Nutritionist Approved</span>
+              <span>Nutrition Info</span>
             </span>
           </div>
 
@@ -169,7 +169,7 @@ export default function ProductDetailPage({ product, navigate, onBack }) {
               star
             </span>
             <span className="font-label-md text-xs font-bold text-on-surface">{currentProduct.rating}</span>
-            <span className="font-body-sm text-[11px] text-on-surface-variant">({currentProduct.reviewsCount} student reviews)</span>
+            <span className="font-body-sm text-[11px] text-on-surface-variant">(sample rating)</span>
           </div>
 
           <div className="flex items-center gap-1 text-on-surface-variant text-xs">
@@ -196,13 +196,13 @@ export default function ProductDetailPage({ product, navigate, onBack }) {
         </div>
       </section>
 
-      {/* Interactive Nutritionist Breakdown Card with Visual Gauges */}
+      {/* Interactive Nutrition Breakdown Card with Visual Gauges */}
       <section className="px-margin mt-6">
         <div className="bg-surface-container-lowest rounded-3xl p-5 shadow-sm border border-surface-container">
           <div className="flex items-center justify-between pb-3 border-b border-surface-container">
             <div className="flex items-center gap-2">
               <span className="material-symbols-outlined text-primary-container text-[22px]">nutrition</span>
-              <h3 className="font-title-sm text-base text-on-surface font-bold">Nutritionist Breakdown</h3>
+              <h3 className="font-title-sm text-base text-on-surface font-bold">Nutrition Breakdown</h3>
             </div>
             <span className="font-label-sm text-xs text-primary font-bold px-2.5 py-1 rounded-full bg-surface-container">
               ⚡ Clean Fuel

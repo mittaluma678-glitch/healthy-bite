@@ -126,7 +126,7 @@ export default function ProfilePage({ navigate }) {
         >
           <div className="flex items-center gap-3">
             <span className="material-symbols-outlined text-[22px] text-primary-container">support_agent</span>
-            <span className="text-xs font-bold text-on-surface">Help & Nutritionist Chat</span>
+            <span className="text-xs font-bold text-on-surface">Help & Contact</span>
           </div>
           <span className="material-symbols-outlined text-[18px] text-outline">chevron_right</span>
         </button>

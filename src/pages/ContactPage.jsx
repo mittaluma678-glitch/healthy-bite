@@ -6,13 +6,15 @@ export default function ContactPage() {
     name: '',
     email: '',
     phone: '',
-    campus: 'Christ University',
+    campus: 'College / Hostel',
     queryType: 'Order Support',
     message: ''
   });
 
   const handleSubmit = (e) => {
     e.preventDefault();
+    const body = `Name: ${formData.name}\nMobile: ${formData.phone}\nLocation: ${formData.campus}\n\n${formData.message}`;
+    window.location.href = `mailto:mittaluma678@gmail.com?subject=${encodeURIComponent('HealthyBite enquiry: ' + formData.queryType)}&body=${encodeURIComponent(body)}`;
     setSubmitted(true);
     setTimeout(() => {
       setSubmitted(false);
@@ -20,7 +22,7 @@ export default function ContactPage() {
         name: '',
         email: '',
         phone: '',
-        campus: 'Christ University',
+        campus: 'College / Hostel',
         queryType: 'Order Support',
         message: ''
       });
@@ -48,19 +50,17 @@ export default function ContactPage() {
           <div className="bg-surface-container-lowest p-4 rounded-2xl border border-surface-container shadow-sm flex flex-col gap-2">
             <div className="flex items-center gap-2.5 text-primary-container">
               <span className="material-symbols-outlined text-[24px]">chat</span>
-              <h3 className="font-bold text-sm text-on-surface">WhatsApp Nutritionist</h3>
+              <h3 className="font-bold text-sm text-on-surface">Email Us</h3>
             </div>
             <p className="text-xs text-on-surface-variant leading-relaxed">
-              Direct chat with on-duty nutritionists for macro advice & calorie splits.
+              mittaluma678@gmail.com
             </p>
             <a 
-              href="https://wa.me/919845012345?text=Hi%20HealthyBite,%20I%20need%20help%20with%20my%20diet"
-              target="_blank"
-              rel="noreferrer"
+              href="mailto:mittaluma678@gmail.com"
               className="mt-1 px-3 py-2 rounded-xl bg-primary-container text-on-primary text-xs font-bold text-center hover:bg-primary transition-all flex items-center justify-center gap-1"
             >
               <span className="material-symbols-outlined text-[15px]">send</span>
-              <span>Open WhatsApp Chat</span>
+              <span>Send Email</span>
             </a>
           </div>
 
@@ -68,15 +68,13 @@ export default function ContactPage() {
           <div className="bg-surface-container-lowest p-4 rounded-2xl border border-surface-container shadow-sm flex flex-col gap-2">
             <div className="flex items-center gap-2.5 text-primary-container">
               <span className="material-symbols-outlined text-[24px]">location_on</span>
-              <h3 className="font-bold text-sm text-on-surface">Campus Hub Kitchen</h3>
+              <h3 className="font-bold text-sm text-on-surface">Location</h3>
             </div>
             <p className="text-xs text-on-surface-variant">
-              GreenRoot Healthy Kitchens<br />
-              12, 80 Feet Road, 4th Block Koramangala<br />
-              Bengaluru, Karnataka 560034
+              Panipat, Haryana (proposed service area)
             </p>
             <span className="text-[11px] text-outline mt-1 font-semibold">
-              Serving: Koramangala, BTM, Christ Main, PES EC
+              Students and office workers
             </span>
           </div>
 
@@ -84,7 +82,7 @@ export default function ContactPage() {
           <div className="bg-surface-container-lowest p-4 rounded-2xl border border-surface-container shadow-sm flex flex-col gap-2">
             <div className="flex items-center gap-2.5 text-primary-container">
               <span className="material-symbols-outlined text-[24px]">schedule</span>
-              <h3 className="font-bold text-sm text-on-surface">Kitchen Timings</h3>
+              <h3 className="font-bold text-sm text-on-surface">Proposed Timings</h3>
             </div>
             <p className="text-xs text-on-surface-variant">
               Breakfast: 8:00 AM – 11:30 AM<br />
@@ -106,9 +104,9 @@ export default function ContactPage() {
             {submitted ? (
               <div className="p-8 text-center bg-primary-fixed/30 rounded-2xl border border-primary-container animate-in fade-in">
                 <span className="material-symbols-outlined text-4xl text-primary-container mb-2">check_circle</span>
-                <h3 className="font-bold text-base text-on-surface">Message Received!</h3>
+                <h3 className="font-bold text-base text-on-surface">Almost done!</h3>
                 <p className="text-xs text-on-surface-variant mt-1">
-                  Thank you! Our campus student coordinator will respond within 30 minutes via WhatsApp or Email.
+                  Your email app should open with the message filled in. Press Send there to submit your enquiry.
                 </p>
               </div>
             ) : (
@@ -119,7 +117,7 @@ export default function ContactPage() {
                     <input 
                       required
                       className="w-full px-3.5 py-2.5 bg-surface-container-low text-xs rounded-xl border border-surface-container focus:outline-none focus:ring-1 focus:ring-primary-container"
-                      placeholder="e.g. Ananya Sharma"
+                      placeholder="Your name"
                       value={formData.name}
                       onChange={e => setFormData({ ...formData, name: e.target.value })}
                     />
@@ -145,12 +143,9 @@ export default function ContactPage() {
                       value={formData.campus}
                       onChange={e => setFormData({ ...formData, campus: e.target.value })}
                     >
-                      <option value="Christ University">Christ University (Main Campus)</option>
-                      <option value="PES University">PES University (RR Campus)</option>
-                      <option value="St. Joseph's University">St. Joseph's University</option>
-                      <option value="Jain University">Jain University (CMS / JC Road)</option>
-                      <option value="Corporate Tech Park">Koramangala Tech Park / WeWork</option>
-                      <option value="Other">Other Campus / Hostel</option>
+                      <option value="College / Hostel">College / Hostel</option>
+                      <option value="Office">Office</option>
+                      <option value="Other">Other</option>
                     </select>
                   </div>
                   <div>
@@ -161,7 +156,7 @@ export default function ContactPage() {
                       onChange={e => setFormData({ ...formData, queryType: e.target.value })}
                     >
                       <option value="Order Support">Active Order Support</option>
-                      <option value="Diet Advice">Free Nutritionist Diet Advice</option>
+                      <option value="Diet Advice">Diet Information Query</option>
                       <option value="Campus Pass">Campus Weekly Meal Pass Query</option>
                       <option value="Hostel Bulk">Hostel Group / Event Bulk Catering</option>
                     </select>

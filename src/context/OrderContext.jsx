@@ -6,7 +6,7 @@ const INITIAL_ORDERS = [
   {
     id: "HB-8492",
     customerName: "Aarav M.",
-    deliveryLocation: "Room 402, Kaveri Hostel, Christ Campus",
+    deliveryLocation: "Room 402, Hostel, Panipat",
     items: [
       { name: "Sprouted Moong Paneer Chilla (2 pcs)", qty: 1, price: 139 },
       { name: "Wild Berry & Chia Seed Smoothie", qty: 1, price: 129 }
@@ -17,15 +17,15 @@ const INITIAL_ORDERS = [
     placedAt: "4 mins ago",
     estimatedDelivery: "18 mins",
     rider: {
-      name: "Ramesh Kumar",
-      phone: "+91 98112 34567",
-      vehicle: "Eco EV Scooter (KA-01-EV-4421)"
+      name: "Demo Rider 1",
+      phone: "",
+      vehicle: "Eco EV Scooter (Demo)"
     }
   },
   {
     id: "HB-8491",
     customerName: "Neha K.",
-    deliveryLocation: "Desk 12, WeWork Koramangala 4th Block",
+    deliveryLocation: "Desk 12, Model Town, Panipat",
     items: [
       { name: "Oats & Beetroot Veggie Burger", qty: 1, price: 169 }
     ],
@@ -35,15 +35,15 @@ const INITIAL_ORDERS = [
     placedAt: "8 mins ago",
     estimatedDelivery: "14 mins",
     rider: {
-      name: "Suresh Gowda",
-      phone: "+91 98450 98765",
-      vehicle: "Electric Bike (KA-03-EB-9012)"
+      name: "Demo Rider 2",
+      phone: "",
+      vehicle: "Electric Bike (Demo)"
     }
   },
   {
     id: "HB-8490",
     customerName: "Karan P.",
-    deliveryLocation: "Block C, 3rd Cross, Koramangala",
+    deliveryLocation: "Sector 11, Panipat",
     items: [
       { name: "Zesty Quinoa & Roasted Chickpea Bowl", qty: 1, price: 189 },
       { name: "Wild Berry & Chia Smoothie", qty: 1, price: 129 }
@@ -58,7 +58,7 @@ const INITIAL_ORDERS = [
   {
     id: "HB-8410",
     customerName: "Ananya S.",
-    deliveryLocation: "Room 304, Kaveri Hostel, Christ Campus",
+    deliveryLocation: "Room 304, Girls Hostel, Panipat",
     items: [
       { name: "Sprouted Moong & Paneer Chilla (2 pcs)", qty: 1, price: 139 },
       { name: "Zesty Quinoa & Roasted Chickpea Bowl", qty: 1, price: 189 }
@@ -69,8 +69,8 @@ const INITIAL_ORDERS = [
     placedAt: "Yesterday at 1:15 PM",
     estimatedDelivery: "Completed",
     rider: {
-      name: "Ramesh Kumar",
-      phone: "+91 98112 34567"
+      name: "Demo Rider 1",
+      phone: ""
     }
   }
 ];
@@ -117,8 +117,8 @@ export function OrderProvider({ children }) {
       estimatedDelivery: "22 mins",
       rider: {
         name: "Devendra Verma",
-        phone: "+91 98765 88990",
-        vehicle: "Ather 450X (KA-05-EV-1088)"
+        phone: "",
+        vehicle: "Ather 450X (Demo)"
       }
     };
 

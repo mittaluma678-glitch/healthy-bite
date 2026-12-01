@@ -150,7 +150,7 @@ export default function OrdersPage({ navigate }) {
                           </div>
                         </div>
                         <a 
-                          href={`tel:${order.rider.phone}`}
+                          href="#" onClick={e => { e.preventDefault(); alert("Demo project: calling is not available."); }}
                           className="px-3 py-1 rounded-full bg-surface-container-lowest text-primary-container text-xs font-bold shadow-sm border border-surface-container hover:bg-primary-container hover:text-on-primary transition-colors flex items-center gap-1"
                         >
                           <span className="material-symbols-outlined text-[14px]">call</span>

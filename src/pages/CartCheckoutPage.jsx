@@ -105,7 +105,7 @@ export default function CartCheckoutPage({ navigate }) {
                 </span>
               </div>
               <p className="font-body-sm text-xs text-on-surface-variant truncate">
-                Eco-friendly hot insulated packaging guaranteed
+                Eco-friendly hot insulated packaging (proposed)
               </p>
             </div>
           </div>
@@ -143,7 +143,7 @@ export default function CartCheckoutPage({ navigate }) {
           </div>
           <div className="mt-2.5 pt-2 border-t border-surface-container/60 flex items-center gap-1.5 text-on-surface-variant text-xs">
             <span className="material-symbols-outlined text-[16px] text-secondary">alternate_email</span>
-            <span className="truncate">Alt address available: Desk 4B, WeWork Koramangala</span>
+            <span className="truncate">Alt address available: Office Desk 4B, Model Town</span>
           </div>
         </div>
       </section>

@@ -66,6 +66,9 @@ export default function App() {
 
       {/* Main Content Area */}
       <main className="flex-1 w-full pt-16">
+        <p className="text-center text-[11px] font-semibold px-4 py-1.5 bg-surface-container text-on-surface-variant">
+          Student demo project. Orders, ratings, prices and figures are sample data.
+        </p>
         {currentPath === 'home' && (
           <HomePage navigate={navigate} onSelectProduct={handleSelectProduct} />
         )}

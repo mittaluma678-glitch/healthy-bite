@@ -5,30 +5,30 @@ export default function AboutUsPage({ navigate }) {
     {
       icon: "spa",
       title: "100% Wholesome Ingredients",
-      desc: "Zero palm oil, zero refined white flour (maida), and zero artificial preservatives. Real ancient millets, fresh cottage cheese, cold-pressed oils, and farm-fresh greens."
+      desc: "Our aim: millets, pulses, paneer and fresh vegetables, with minimal palm oil, refined flour (maida) and preservatives."
     },
     {
       icon: "nutrition",
-      title: "Clinical Macro Transparency",
-      desc: "Every meal card displays real certified protein grams, calibrated calorie counts, and diabetic-friendly glycemic loads vetted by licensed sports nutritionists."
+      title: "Macro Transparency",
+      desc: "Every meal card shows approximate calorie and protein values to support informed food choices."
     },
     {
       icon: "school",
       title: "Built for Student Budgets",
-      desc: "Healthy food shouldn't cost a fortune. With our student saver pass starting at ₹99/day, university students get restaurant-grade clean nutrition at mess prices."
+      desc: "A proposed student saver pass starting at ₹99/day to keep healthy meals affordable."
     },
     {
       icon: "bolt",
-      title: "Campus Express Hot Drop",
-      desc: "Hot, insulated delivery straight to your hostel gate, university library steps, or corporate tech-park desk within 25 minutes flat."
+      title: "Campus Delivery",
+      desc: "Proposed delivery to hostels, campuses and offices in Panipat."
     }
   ];
 
   const MILESTONES = [
-    { number: "45,000+", label: "Clean Meals Served to Bengaluru Students" },
-    { number: "98/100", label: "FSSAI Safety & Hygiene Audit Rating" },
-    { number: "18+", label: "Partner Campuses (Christ, PES, Jain, St. Joseph's)" },
-    { number: "4.9 ★", label: "Average Student & Professional Rating" }
+    { number: "12", label: "Healthy Meal Options" },
+    { number: "₹99", label: "Proposed Daily Student Pass" },
+    { number: "Panipat", label: "Proposed Service Area" },
+    { number: "Veg", label: "Focus on Plant & Dairy Foods" }
   ];
 
   return (
@@ -42,7 +42,7 @@ export default function AboutUsPage({ navigate }) {
           Fueling ambitious minds with <span className="text-primary-container">honest nutrition</span>.
         </h1>
         <p className="font-body-md text-sm md:text-base text-on-surface-variant mt-4 max-w-2xl leading-relaxed">
-          Founded in Bengaluru by university alumni and certified sports nutritionists, HealthyBite exists to solve the student nutrition crisis: endless oily mess food, late-night deep-fried snacks, and afternoon sugar crashes during lectures.
+          HealthyBite is a student project by Uma Mittal (B.Sc. Nutrition and Dietetics), proposed for students and office workers in Panipat. It aims to offer calorie-conscious alternatives to oily snacks and processed fast food.
         </p>
 
         <div className="flex flex-wrap gap-3 mt-6">
@@ -102,28 +102,12 @@ export default function AboutUsPage({ navigate }) {
         </div>
       </div>
 
-      {/* Kitchen & FSSAI Standards Section */}
-      <div className="bg-surface-container-high rounded-3xl p-6 md:p-8 flex flex-col md:flex-row items-center justify-between gap-6 border border-surface-container shadow-sm mb-6">
-        <div className="flex-1">
-          <div className="inline-flex items-center gap-1 text-primary-container font-bold text-xs uppercase tracking-wider mb-1">
-            <span className="material-symbols-outlined text-[16px]">verified</span> FSSAI Certified Cloud Kitchens
-          </div>
-          <h3 className="font-title-md md:font-headline-md text-xl font-extrabold text-on-surface">
-            Hygiene tested daily. Zero compromises.
-          </h3>
-          <p className="text-xs md:text-sm text-on-surface-variant mt-2 leading-relaxed">
-            Our central kitchen in Koramangala operates under medical-grade air filtration and strict sanitization routines. We source our cold-pressed mustard & olive oils directly from rural cooperatives and procure farm greens every morning at 4:30 AM.
-          </p>
-        </div>
-
-        <div className="bg-surface-container-lowest p-4 rounded-2xl border border-surface-container text-center shrink-0 w-full md:w-56">
-          <span className="text-3xl font-extrabold text-primary-container block">FSSAI</span>
-          <span className="text-[11px] text-on-surface-variant mt-0.5 block">Lic. No. 11223344556677</span>
-          <div className="mt-2.5 pt-2 border-t border-surface-container flex items-center justify-center gap-1 text-xs text-primary font-bold">
-            <span className="material-symbols-outlined text-[16px]">done_all</span>
-            <span>100% Quality Pass</span>
-          </div>
-        </div>
+      {/* Food Safety Plan */}
+      <div className="bg-surface-container-high rounded-3xl p-6 md:p-8 border border-surface-container shadow-sm mb-6">
+        <h3 className="font-title-md md:font-headline-md text-xl font-extrabold text-on-surface">Food safety plan</h3>
+        <p className="text-xs md:text-sm text-on-surface-variant mt-2 leading-relaxed">
+          Before launch, partner kitchens would need FSSAI registration or licence and regular hygiene checks.
+        </p>
       </div>
     </div>
   );
